@@ -128,8 +128,92 @@ header{flex-wrap:wrap;justify-content:center;padding-bottom:8px}nav{flex-wrap:wr
 #caption{max-width:65%}#gate{overflow:auto}#gate label{cursor:pointer}
 @media(max-width:760px){#caption{max-width:100%}.pro #exact{width:58px}#bots .player small{font-size:10px;white-space:normal}#bots .player{max-height:75px}}
 @media(max-height:420px){#gate{gap:8px}#gate span{display:none}}
+html{background:#090809;color-scheme:dark}
+body{max-width:1210px;background:none;isolation:isolate}
+body:before,#gate:before{content:"";position:fixed;inset:0;background:linear-gradient(180deg,#06060991,#0b0b120d 18%,#09091242 40%,#080607c9 94%),url(room.webp) center top/cover;z-index:-1;pointer-events:none}
+body.plain:before,.plain #gate:before{background:radial-gradient(ellipse at top,#253141,#080b11)}
+header{border:0;padding:0 0 8px;margin:0 0 8px;filter:drop-shadow(0 2px 6px #000)}
+strong{color:#ffdfa4;text-shadow:0 2px 4px #000}strong:after{color:#ffe1ae}
+header button,#logs,#tip,#quick button{background:linear-gradient(#211d1af5,#0b0b0dec);border-color:#c598565e;color:#f7dfbb}
+#volume,#silent{display:none}
+#info{width:fit-content;margin:auto;background:#0b0909da;border:1px solid #e3b87450;border-radius:30px;padding:7px 19px;color:#f4deb9}
+main{margin-top:31px}
+#center:before{font:600 13px Georgia;letter-spacing:4px;color:#e8ce9c9c}
+#rank{color:#fff2cf}#pot{background:#061b19c9;border-color:#e5c28188}
+#gate{isolation:isolate;backdrop-filter:none;gap:16px;background:none}
+#gate:before{background:radial-gradient(ellipse at center,#030717de 0,#030710a6 37%,transparent 68%),linear-gradient(#02020a10,#06060999),url(room.webp) center top/cover}
+#gate span{color:#ffda8e;font:64px Georgia;line-height:1}
+#gate b{color:#f6d59f;letter-spacing:.55em;font:16px Georgia;letter-spacing:.55em;margin-left:.55em}
+#gate h1{color:#ffe5b5;font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;font-weight:500;letter-spacing:.13em;font-size:clamp(30px,4.8vw,72px)}
+#gate small{color:#f5e5cc;letter-spacing:.12em}
+#gate #join{border:1px solid #ffe6a9;box-shadow:inset 0 0 0 3px #9c6d38,0 5px 35px #c8872f66;background:linear-gradient(120deg,#d7a65a,#ffedbe 44%,#cd8e36);margin-top:10px}
+#gate #beforePlay{font-size:14px;background:#100f10cc;color:#f7dca8;padding:10px 26px;box-shadow:none;border:1px solid #c6975a88}
+#gate .cast{display:flex;margin:9px auto}
+#gate .cast u{margin:0 -5px;width:clamp(40px,6vw,68px);aspect-ratio:1}
+#gate .cast u:nth-child(3){transform:scale(1.21);z-index:1}
+.player,#hero .player{background:linear-gradient(120deg,#332820 0,#181516 45%,#0e0d0f);border:1px solid #cba66a9e;box-shadow:0 6px 13px #000b,inset 0 0 0 2px #ffffff09;padding-left:24px}
+.player.active,#hero .player.active{border-color:#ffe2a0;box-shadow:0 0 0 2px #c58e3e,0 0 21px #ffc65ea6,inset 0 0 20px #ffbf552f}
+.player small{color:#dfcebc}
+#bots .player u,#hero .player u,.cast u,#portraits button,.speaker u{
+ display:block;border:2px solid #f4cc8f;background:#21140c url(faces.webp) var(--pos) /300% 300% no-repeat;
+ border-radius:50%;box-shadow:0 4px 12px #0009,0 0 0 2px #2b1c11,inset 0 0 5px #0008}
+#bots .player u,#hero .player u{width:64px;height:64px;top:50%;left:4px}
+.noFaces #bots .player u,.noFaces #hero .player u,.noFaces .cast,.noFaces .speaker u{display:none}
+.noFaces .player,.noFaces #hero .player{padding-left:7px}
+#dock,dialog{background:linear-gradient(125deg,#282222f7,#100f12fa 60%,#1b1613f7);border-color:#997448;box-shadow:inset 0 1px #ffe6a629,0 14px 34px #0009}
+#dock{max-width:850px}
+#call,#next,#apply,#start{background:linear-gradient(#2a7e69,#105848);border-color:#67c8a3;color:#f2fff7}
+#raise{background:linear-gradient(135deg,#e6b165,#ffe2a2,#c78f48);color:#2b1b0d}
+#all{background:linear-gradient(#682731,#401421);border-color:#b2655f}
+#fold{background:linear-gradient(#373438,#212125);color:#eae4dd}
+#caption,#foot,#hotkeys,#proInfo{color:#e5d6be}
+#personal{width:min(510px,96%);padding:0;overflow:hidden}
+dialog section,#coach section{background:#1d1919}
+#personal section{position:static;padding:12px 18px}
+#tabs{display:flex;gap:3px;padding:4px 12px;background:#100e0c}
+#tabs button{flex:1;box-shadow:none;border:0;background:none;padding:10px 2px;font-size:14px;color:#cdbda3}
+#tabs button.chosen{color:#ffe1a8;border-bottom:2px solid #eac181;border-radius:0}
+#fields{height:min(56vh,510px);overflow:auto;padding:8px 20px 14px}
+#fields label{min-height:40px;gap:16px;margin:7px 0;font-size:14px}
+#fields select,#fields input[type=text]{padding:9px 11px;background:#0e0e11;border-color:#806c52}
+#fields h3{margin:16px 0 5px}
+#personal #apply{margin:10px 5%;width:90%}
+#portraits{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:14px 6px}
+#portraits button{width:100%;aspect-ratio:1;padding:0;border-color:#766b5c}
+#portraits button.chosen{border-color:#ffe392;outline:2px solid #f3b652;outline-offset:3px}
+.speaker u{width:32px;height:32px;margin-right:4px}
+.speaker input,.sw{appearance:none;cursor:pointer;position:relative;width:40px;height:23px;border:1px solid #ffffff38;border-radius:18px;background:#363339;margin-left:auto;flex:none}
+.sw:before,.speaker input:before{content:"";position:absolute;top:2px;left:2px;background:white;width:17px;height:17px;border-radius:100%}
+.sw:checked,.speaker input:checked{background:#b08240}
+.sw:checked:before,.speaker input:checked:before{left:19px}
+#quick[hidden],#caption[hidden],#stacks[hidden],#rank[hidden],#logs[hidden],#tip[hidden]{display:none}
+#warningVoice{background:#0e0b0bd9;padding:4px}
+@media(max-width:950px){#bots .player u,#hero .player u{width:50px;height:50px}}
+@media(max-width:760px){
+body:before,#gate:before{background-size:cover,auto 100%;background-position:center,20% top}
+#gate:before{background-size:cover,cover,auto 100%;background-position:center,center,24% top}
+#gate{gap:12px}
+#gate h1{font-size:28px}
+#center:before{font-size:9px;letter-spacing:1px}
+#info{padding:5px 8px}header{padding:0}
+#bots .player u,#hero .player u{width:33px;height:33px;left:6px;top:2px;border-width:1px}
+.player,#hero .player{padding-left:2px}
+.player em{padding-left:15px}
+#hero .player u{top:65%;left:0}
+#hero .player em{padding:0}
+#bots .player .cards{left:56%}
+#bots i{width:20px}
+#hero .player{top:91%}
+#tabs button{font-size:12px}#fields{padding:7px 14px}
+}
+@media(max-width:415px){#bots .player u,#hero .player u{width:28px;height:28px}#bots .player small{font-size:9.5px}}
+@media(max-height:530px){#gate{gap:4px}#gate span,#gate .cast{display:none}#fields{height:36vh}}
+.flying{position:fixed;z-index:5;pointer-events:none;background:#b03729;border:3px dashed #ffefc6;box-shadow:0 2px 0 #7f261b,0 4px 5px #0009;width:21px;height:21px;border-radius:50%}
+#foot[hidden]{display:none}
+#personal .speaker{gap:5px}
+#gate{overflow-y:auto}
 </style>
-<div id="gate"><span>♠</span><b>NIGHTFALL</b><h1 id="intro"></h1><small id="introNote"></small><button id="join" onclick="enter()"></button><small id="silent"></small><label style="margin:0"><input style="width:auto" type="checkbox" id="muteStart" onchange="custom.voice=+!this.checked;save();updateUI()"><small id="muteText"></small></label></div>
+<div id="gate"><span>♠</span><b>NIGHTFALL</b><h1 id="intro"></h1><small id="introNote"></small><div id="cast" class="cast"></div><button id="join" onclick="enter()"></button><button id="beforePlay" onclick="customize()"></button><small id="silent"></small><label style="margin:0"><input style="width:auto" type="checkbox" id="muteStart" onchange="custom.voice=+!this.checked;save();updateUI()"><small id="muteText"></small></label></div>
 <header><strong id="brand"></strong><nav><button id="voice" onclick="toggleVoice()"></button><button id="sound" onclick="music()"></button><input type="range" id="volume" min="0" max="100" oninput="volumeChange()"><button id="lang" onclick="hush();voiceFailure=false;english=!english;save();render()"></button><button id="profile" onclick="customize()"></button><button id="settings"  onclick="configure()"></button></nav></header>
 <aside id="info"></aside>
 <small id="warningVoice" hidden></small><main><canvas id="scene"></canvas><div id="bots"></div><div id="center"><div><canvas id="stacks" width="260" height="100"></canvas><article id="pot"></article></div><div class="cards" id="board"></div><small id="rank"></small></div><div id="hero"></div></main>
@@ -137,7 +221,7 @@ header{flex-wrap:wrap;justify-content:center;padding-bottom:8px}nav{flex-wrap:wr
 <div id="controls"><label><span id="to"></span><input type="range" id="size" oninput="$('amount').textContent=this.value;$('exact').value=this.value"><b id="amount"></b><input id="exact" type="number" inputmode="numeric" onchange="setExact(this.value)"><span id="quick"><button onclick="quick(.33)">⅓</button><button onclick="quick(.5)">½</button><button onclick="quick(1)">1×</button></span></label>
 <section><button id="fold" onclick="wager(-1)"></button><button id="call" onclick="wager(high)"></button><button id="raise" onclick="wager(+$('size').value)"></button><button id="all" onclick="wager(limit())"></button></section></div>
 <button id="next" onclick="over()?configure():deal()"></button>
-</div><dialog id="personal"><section><b id="profileTitle"></b><button onclick="$('personal').close()">×</button></section><div id="fields"></div><button id="apply" onclick="$('personal').close()"></button></dialog>
+</div><dialog id="personal"><section><b id="profileTitle"></b><button onclick="$('personal').close()">×</button></section><div id="tabs"></div><div id="fields"></div><button id="apply" onclick="$('personal').close()"></button></dialog>
 <dialog id="coach"><section><b id="guideTitle"></b><button onclick="$('coach').close()">×</button></section><div id="progress"></div><div id="chart"><div><small id="yourLabel"></small><div id="sample" class="cards"></div></div><div><small id="sharedLabel"></small><div id="shared" class="cards"></div></div></div><div id="best" style="text-align:center;padding-top:12px"><b id="bestTitle"></b><div class="cards" id="five"></div></div><h3 id="current"></h3><p id="advice"></p><small id="learn"></small><p id="explain"></p><small id="order"></small><h3 id="rankTitle"></h3><div id="atlas"></div></dialog>
 <small id="hotkeys"></small><dialog id="timeline"><section><b id="timelineTitle"></b><button onclick="$('timeline').close()">×</button></section><ul id="events"></ul></dialog><footer id="foot"></footer>
 <details style="margin:18px auto;color:#c3d5e2;line-height:1.8"><summary id="help"></summary><small id="rules"></small></details><dialog id="options"><section><b id="title"></b><button onclick="$('options').close()">×</button></section>
@@ -173,15 +257,99 @@ function note(n,time,duration,level){
  o.type=custom.track===2?'triangle':'sine';o.frequency.value=440*2**((n-69)/12);o.connect(g);g.connect(gain)
  g.gain.setValueAtTime(0,time);g.gain.linearRampToValueAtTime(level,time+.06);g.gain.exponentialRampToValueAtTime(.0001,time+duration);o.start(time);o.stop(time+duration)
 }
-let custom={nick:'',icon:0,felt:0,back:0,suits:0,track:0,speed:1,safe:1,pro:0,ai:0,angle:1,rail:0,light:0,motion:1,keys:0,foldGuard:1,preset:0,voice:1,rate:1,loud:85,pitch:1,...prefs.custom}
-const icons=['♠','♛','♞','♣','♥','♦','★','☾','♜']
+let custom={nick:'',icon:0,felt:0,back:0,suits:0,track:0,speed:1,safe:1,pro:0,ai:0,angle:1,rail:0,light:0,motion:1,keys:0,foldGuard:1,preset:0,voice:1,rate:1,loud:85,pitch:1,transfer:1,variants:1,faces:1,room:1,chips3d:1,strength:1,sub:1,history:1,tips:1,fast:1,footer:1,dealer:1,actions:1,muted:[],...prefs.custom}
+
 const places=['','','50,11','15,27 85,27','13,29 50,11 87,29','14,68 28,12 72,12 86,68','13,68 15,27 50,10 85,27 87,68','13,68 15,27 34,10 66,10 85,27 87,68','18,91 13,68 15,27 50,10 85,27 87,68 82,91','18,91 13,68 15,27 34,10 66,10 85,27 87,68 82,91']
 function styleTable(){
  let s=document.body.style
- s.setProperty('--felt',['#148465','#1a608b','#8b3046','#584384','#365258'][custom.felt])
+ s.setProperty('--felt',['#086454','#104968','#8b3046','#584384','#365258'][custom.felt])
  s.setProperty('--back',['#214470','#a22233','#22242b','#604493'][custom.back])
  document.body.classList.toggle('four',!!custom.suits)
 }
+function flyChips(index,reverse=false){
+ if(!unlocked||!custom.transfer||matchMedia('(prefers-reduced-motion: reduce)').matches)return
+ let seat=index?$('bots').children[index-1]:$('hero').firstElementChild
+ if(!seat)return
+ let a=seat.getBoundingClientRect(),b=$('pot').getBoundingClientRect()
+ if(reverse)[a,b]=[b,a]
+ for(let j=0;j<3;j++){
+ let chip=document.createElement('span')
+ chip.className='flying';chip.style.left=(a.left+a.width/2-9)+'px';chip.style.top=(a.top+a.height/2-10)+'px'
+ document.body.append(chip)
+ let dx=b.left+b.width/2-a.left-a.width/2,dy=b.top+b.height/2-a.top-a.height/2
+ let flight=chip.animate([{transform:'scaleY(.62)',opacity:0},{opacity:1,offset:.15},{transform:'translate('+dx*.5+'px,'+(dy*.5-18)+'px) rotate(80deg) scaleY(.7)',offset:.5},{transform:'translate('+dx+'px,'+dy+'px) scaleY(.6)',opacity:0}],{duration:370,delay:j*45+(reverse?270:0),fill:'both',easing:'ease-in-out'})
+ flight.onfinish=()=>chip.remove()
+ }
+}
+
+function portrait(i){
+ let index=i===0?custom.icon:i===custom.icon?0:i
+ return '--pos:'+(index%3*50)+'% '+(Math.floor(index/3)*50)+'%'
+}
+function showFeatures(){
+ document.body.classList.toggle('plain',!custom.room)
+ document.body.classList.toggle('noFaces',!custom.faces)
+ for(let [id,k] of Object.entries({caption:'sub',tip:'tips',quick:'fast',logs:'history',stacks:'chips3d',rank:'strength',foot:'footer'}))$(id).hidden=!custom[k]
+ document.querySelector('details').hidden=!custom.tips
+ put('beforePlay',t('个人设置','Preferences'))
+ $('cast').innerHTML=[1,2,0,4,5].map(i=>'<u style="'+portrait(i)+'"></u>').join('')
+}
+function organize(){
+ let root=$('fields'),tabs=$('tabs'),groups=Array.from({length:5},()=>document.createElement('div'))
+ tabs.replaceChildren()
+ const titles=t('人物,牌桌,播报,音乐,显示','Player,Table,Voice,Music,Display').split(',')
+ function tab(i){
+ groups.forEach((g,j)=>{g.hidden=i!==j;tabs.children[j].classList.toggle('chosen',i===j)})
+ root.scrollTop=0
+ }
+ titles.forEach((title,i)=>{let b=document.createElement('button');b.textContent=title;b.onclick=()=>tab(i);tabs.append(b)})
+ let group=0
+ for(let el of [...root.children]){
+ if(el.tagName==='H3'){group=group===0?1:group===1?2:4;continue}
+ let id=el.querySelector('select')?.id
+ if(id==='opttrack')group=3
+ let dst=['optsafe','optspeed'].includes(id)?1:group
+ groups[dst].append(el)
+ }
+ root.replaceChildren(...groups)
+ function sw(g,key,title,idx){
+ let l=document.createElement('label'),box=document.createElement('input')
+ box.type='checkbox';box.className='sw';box.id='switch-'+key+(idx??'')
+ box.checked=idx===undefined?!!custom[key]:!custom.muted.includes(idx)
+ if(idx!==undefined){l.className='speaker';let face=document.createElement('u');face.style.cssText=portrait(idx);l.append(face)}
+ l.append(title,box);g.append(l)
+ box.onchange=()=>{
+ if(idx===undefined)custom[key]=+box.checked
+ else custom.muted=box.checked?custom.muted.filter(n=>n!==idx):[...custom.muted,idx]
+ if(g===groups[2]){hush();voiceFailure=false}
+ if(key==='history'&&!custom.history)logbook=[]
+ save();render()
+ }
+ }
+ let portraits=document.createElement('div');portraits.id='portraits'
+ for(let i=0;i<9;i++){
+ let b=document.createElement('button')
+ b.style.cssText='--pos:'+(i%3*50)+'% '+Math.floor(i/3)*50+'%'
+ b.ariaLabel=t('头像 ','Portrait ')+(i+1);b.classList.toggle('chosen',custom.icon===i)
+ b.onclick=()=>{custom.icon=i;save();render();for(let btn of portraits.children)btn.classList.toggle('chosen',btn===b)
+ groups[2].querySelectorAll('.speaker u').forEach((face,j)=>face.style.cssText=portrait(j))}
+ portraits.append(b)
+ }
+ groups[0].append(portraits)
+ sw(groups[0],'faces',t('显示人物头像','Show portraits'))
+ let voices=groups[2],rest=[...voices.children]
+ sw(voices,'voice',t('语音总开关','All speech'))
+ sw(voices,'dealer',t('裁判 · 盲注、发牌、轮次、结算','Dealer · blinds, streets, results'))
+ sw(voices,'variants',t('区分玩家音调','Vary pitch by seat'))
+ sw(voices,'actions',t('玩家操作播报','Announce actions'))
+ let label=document.createElement('h3');label.textContent=t('允许播报的座位','Seats to announce');voices.append(label)
+ P.forEach(p=>sw(voices,'muted',p.i?nameOf(p.i):t('本人','Me'),p.i))
+ voices.append(...rest)
+ let display=groups[4]
+ for(let [key,zh,en] of [['room','包厢背景','Room'],['transfer','下注与派彩动画','Moving chips'],['chips3d','筹码堆叠','Chip stacks'],['strength','当前牌型','Hand strength'],['sub','行动字幕','Captions'],['history','记录行动（关闭后清空）','Log actions (off clears log)'],['tips','图文提示和规则','Guide and rules'],['fast','快捷下注','Bet presets'],['footer','底部信息','Footer']])sw(display,key,t(zh,en))
+ tab(0)
+}
+
 function customize(){
  put('profileTitle',t('个性化','Personalize'));put('apply',t('完成','Done'))
  $('fields').replaceChildren()
@@ -197,7 +365,7 @@ function customize(){
  add(title,s)
  }
  settingsExtra(choice,add)
- choice('icon',t('头像','Avatar'),icons)
+
  choice('felt',t('桌布','Felt'),t('翡翠绿,深海蓝,勃艮第红,紫罗兰,石墨灰','Emerald,Ocean,Burgundy,Violet,Graphite').split(','))
  choice('back',t('牌背','Card backs'),t('藏蓝,绯红,曜黑,紫晶','Navy,Ruby,Onyx,Amethyst').split(','))
  choice('suits',t('花色','Suits'),[t('经典双色','Classic'),t('四色','Four colors')])
@@ -206,7 +374,7 @@ function customize(){
  choice('track',t('背景音乐','Soundtrack'),t('午夜海岸,雨中漫步,霓虹列车,月光花园','Midnight Coast,Rain Walk,Neon Express,Moon Garden').split(','))
  let v=$('volume').cloneNode();v.removeAttribute('id');v.style.display='block';v.value=$('volume').value;v.oninput=()=>{$('volume').value=v.value;volumeChange()};add(t('音量','Volume'),v)
  let play=document.createElement('button');play.onclick=()=>{music();play.textContent=$('sound').textContent};play.textContent=$('sound').textContent;add(t('试听','Player'),play)
- $('personal').showModal()
+ organize();$('personal').showModal()
 }
 function restartSong(){
  clearInterval(clock);gain.disconnect();gain=ctx.createGain();gain.connect(ctx.destination);volumeChange();beat=0;bar();clock=setInterval(bar,[3200,2700,2000,4000][custom.track])
@@ -328,7 +496,8 @@ function act(target){
  }
  let action=target<0?t('弃牌','folds'):!p.stack?t('全下至 ','all in to ')+p.bet:p.bet>was?(was?t('加注到 ','raises to '):t('下注 ','bets '))+p.bet:p.bet===old?t('过牌','checks'):t('跟注 ','calls ')+(p.bet-old)
  lastAction[turn]=action
- report(nameOf(turn)+' '+action)
+ if(p.bet>old)flyChips(turn)
+ report(nameOf(turn)+' '+action,turn)
  advance(turn)
 }
 // Estimate equity using only the acting seat's hand and exposed community cards.
@@ -385,6 +554,7 @@ function finish(){
  P.forEach(p=>p.stack+=prizes[p.i])
  if(mode&&!P[0].stack)place=1+P.filter(p=>p.stack||p.initial>P[0].initial).length
  render()
+ prizes.forEach((v,i)=>{if(v)flyChips(i,true)})
  report((show?t('摊牌。','Showdown. '):'')+$('msg').textContent);put('caption',show?t('摊牌','Showdown'):t('本手结束','Hand complete'))
 }
 function over(){return mode&&(!P[0].stack||alive().length===1)}
@@ -396,10 +566,10 @@ function seat(p){
  if(!end&&p.initial&&!p.fold&&lastAction[p.i])state=lastAction[p.i]+(p.bet&&p.stack&&lastAction[p.i].includes(t('跟注','calls'))?' · '+p.bet:'')
  let [x,y]=p.i?places[count].split(' ')[p.i-1].split(','):[50,91]
  let n=document.createElement('em');n.textContent=nameOf(p.i);n.title=n.textContent
- return '<div style="--x:'+x+'%;--y:'+y+'%" class="player '+(p.fold?'dim':!end&&turn===p.i?'active':'')+'"><u>'+icons[p.i||custom.icon]+'</u>'+(dealer===p.i?'<q>D</q>':'')+n.outerHTML+'<b>'+p.stack+'</b><div class="cards">'+cards(!p.i||show&&!p.fold?p.hole:[-1,-1])+'</div><small class="'+(!end&&p.bet?'bet':'')+'">'+state+'</small></div>'
+ return '<div style="--x:'+x+'%;--y:'+y+'%" class="player '+(p.fold?'dim':!end&&turn===p.i?'active':'')+'"><u style="'+portrait(p.i)+'"></u>'+(dealer===p.i?'<q>D</q>':'')+n.outerHTML+'<b>'+p.stack+'</b><div class="cards">'+cards(!p.i||show&&!p.fold?p.hole:[-1,-1])+'</div><small class="'+(!end&&p.bet?'bet':'')+'">'+state+'</small></div>'
 }
 function render(){
- styleTable();put('profile',t('个性化','Style'));put('tip',t('？ 提示','? Tips'))
+ styleTable();put('profile',t('设置','Setup'));put('tip',t('？ 提示','? Tips'))
  $('quick').querySelectorAll('button').forEach(b=>b.disabled=end||!!turn||!canRaise())
 
  put('help',t('玩法与牌型','Rules and hands'))
@@ -469,26 +639,45 @@ function scene(){
  let l=.34+.52*sin(a)+.56*Math.exp(-((k-9)**2)/9)
  paint(ring(r,z),'rgb('+leather.map(v=>Math.round(v*l)).join(',')+')')
  }
+ g.save()
+ g.clip(ring(2*unit,4))
+ let gloss=metal(['#ffbe6326','#ffde9620','#00000033','#ffffff18','#00000029','#ffdfa742','#00000055','#fff7cd1c'])
+ paint(ring(2*unit,4),gloss)
+ for(let j=0;j<16;j++){
+ let a=pi*(j+.5)/8
+ g.beginPath()
+ for(let i=0;i<=28;i++){
+ let r=(2+13*(1-cos(pi*i/28)))*unit
+ g.lineTo(...point((rx-r)*pow(cos(a)),(ry-r)*pow(sin(a)),3+14*sin(pi*i/28)))
+ }
+ g.lineWidth=2;g.strokeStyle='#0008';g.stroke()
+ }
+ g.restore()
+ edge(ring(1,3),gold,2)
  g.setLineDash([3,4]);edge(ring(7*unit,15),'#ffebc044',1);g.setLineDash([])
  for(let i=0;i<24;i++){
  let a=pi*i/12,[x,y]=point((rx-15*unit)*pow(cos(a)),(ry-15*unit)*pow(sin(a)),17)
  g.beginPath();g.ellipse(x,y,3*unit,2*unit,0,0,2*pi);g.fillStyle=gold;g.fill()
  }
- let felt=ring(32*unit,0)
- paint(ring(28*unit,3),gold);paint(felt,document.body.style.getPropertyValue('--felt'))
+ let felt=ring(38*unit,0)
+ paint(ring(28*unit,3),gold);paint(ring(31*unit,2),wood);paint(ring(36*unit,1),gold);paint(felt,document.body.style.getPropertyValue('--felt'))
  g.save();g.clip(felt)
  let light=g.createRadialGradient(W*.45,H*.43,5,W*.5,H*.49,W*.53)
- light.addColorStop(0,['#ffefb328','#b9e8ff22','#03071944'][custom.light]);light.addColorStop(.78,'#00121f55');light.addColorStop(1,'#0009')
+ light.addColorStop(0,['#ffefb32a','#b9e8ff22','#03071944'][custom.light]);light.addColorStop(.78,'#00121f55');light.addColorStop(1,'#0009')
  paint(felt,light)
  let tile=document.createElement('canvas');tile.width=tile.height=96
  let tc=tile.getContext('2d'),pixels=tc.createImageData(96,96)
  for(let i=0;i<pixels.data.length;i+=4){
- let v=Math.random()*255;pixels.data[i]=pixels.data[i+1]=pixels.data[i+2]=v;pixels.data[i+3]=20
+ let v=Math.random()*255;pixels.data[i]=pixels.data[i+1]=pixels.data[i+2]=v;pixels.data[i+3]=13
  }
  tc.putImageData(pixels,0,0);paint(felt,g.createPattern(tile,'repeat'))
  g.shadowColor='#000b';g.shadowBlur=18;g.shadowOffsetY=6;edge(felt,'#071016',6);g.restore()
  edge(ring(56*unit,0),'#ffe9b152',1.2)
  edge(ring(61*unit,0),'#ffe9b12a',1)
+ for(let j=0;j<24;j++){
+ let a=pi*j/12, [x,y]=point((rx-59*unit)*pow(cos(a)),(ry-59*unit)*pow(sin(a)),0)
+ g.save();g.translate(x,y);g.rotate(pi/4);g.fillStyle='#f4d59a91';g.fillRect(-3*unit,-3*unit,6*unit,6*unit);g.restore()
+ }
 }
 function piles(){
  let c=$('stacks'),g=c.getContext('2d')
@@ -512,7 +701,7 @@ new ResizeObserver(scene).observe($('scene'))
 const synth=window.speechSynthesis
 let logbook=[],pending=[],speaking=false,unlocked=false,serial=0,voiceFailure=false,watch,seatSB,seatBB,lastAction=[],lastBoard=0
 function voiceLabel(){
- put('voice',custom.voice?t('裁判 开','Voice on'):t('裁判 关','Voice off'))
+ put('voice',custom.voice?t('语音 开','Voice on'):t('语音 关','Voice off'))
  $('voice').classList.toggle('on',!!custom.voice)
  $('voice').setAttribute('aria-pressed',!!custom.voice)
  $('warningVoice').hidden=!custom.voice||!voiceFailure
@@ -521,15 +710,18 @@ function voiceLabel(){
 function hush(){
  serial++;clearTimeout(watch);pending=[];speaking=false;synth?.cancel()
 }
+function previewVoice(){
+ unlocked=true;say(t('翻牌。请行动。','The flop. Your turn.'),-1);unlocked=false
+}
 function readNext(){
  if(!custom.voice||!unlocked||speaking||!pending.length)return
  if(!synth||!window.SpeechSynthesisUtterance){voiceFailure=true;voiceLabel();pending=[];return}
- let u=new SpeechSynthesisUtterance(pending.shift()),id=++serial
+ let {message,seat}=pending.shift(),u=new SpeechSynthesisUtterance(message),id=++serial
  u.lang=english?'en-US':'zh-CN'
  let voices=synth.getVoices().filter(v=>v.lang.toLowerCase().startsWith(english?'en':'zh'))
  let selected=voices.find(v=>v.name===custom[english?'enVoice':'zhVoice'])||voices.find(v=>v.lang.replace('_','-').toLowerCase()===u.lang.toLowerCase())
  if(selected)u.voice=selected
- u.rate=[.93,1.18,1.5][custom.rate];u.volume=custom.loud/100;u.pitch=[.8,1,1.15][custom.pitch]
+ u.rate=[.93,1.18,1.5][custom.rate];u.volume=custom.loud/100;u.pitch=[.8,1,1.15][custom.pitch]*(custom.variants&&seat>=0?[1,1.12,.88,.96,1.16,.91,1.08,.84,1.2][seat]:1)
  speaking=true
  function done(failed){
  if(id!==serial)return
@@ -541,23 +733,25 @@ function readNext(){
  watch=setTimeout(()=>done(true),14000)
  try{synth.speak(u)}catch{done(true)}
 }
-function say(message){
+function say(message,seat){
+ if(seat!==-1&&(seat===undefined?!custom.dealer:!custom.actions||custom.muted.includes(seat)))return
  if(!custom.voice||!unlocked||voiceFailure)return
- pending.push(message);readNext()
+ pending.push({message,seat});readNext()
 }
-function report(message){
- logbook.push(message);if(logbook.length>160)logbook.shift()
- put('caption',message);say(message)
+function report(message,seat){
+ if(custom.history)logbook.push(message);if(logbook.length>160)logbook.shift()
+ put('caption',message);say(message,seat)
 }
 function toggleVoice(){
  hush();custom.voice=+!custom.voice;voiceFailure=false;save();voiceLabel()
- say(t('裁判播报已开启。','Dealer voice on.'))
+ say(t('语音已开启。','Voice on.'),-1)
 }
 function enter(){
+ hush()
  $('gate').inert=true
  for(let e of document.querySelectorAll('header,main,#dock,details'))e.inert=false
  $('gate').hidden=true;unlocked=true
- if(custom.voice){voiceFailure=false;say(logbook.slice(-2).join('。'))}
+ if(custom.voice){voiceFailure=false;say($('caption').textContent)}
  if(!end&&!turn)say(t('请行动','Your turn'))
 }
 function historyPanel(){
@@ -587,15 +781,16 @@ function settingsExtra(choice,add){
  voices.value=custom[key]||'';voices.onchange=()=>{custom[key]=voices.value;save()};add(t('裁判声音','Dealer voice'),voices)
  let v=document.createElement('input');v.type='range';v.min=0;v.max=100;v.value=custom.loud;v.oninput=()=>{custom.loud=+v.value;save()};add(t('播报音量','Voice volume'),v)
  let test=document.createElement('button');test.textContent=t('试听','Test')
- test.onclick=()=>{hush();custom.voice=1;voiceFailure=false;save();voiceLabel();say(t('翻牌。请行动。','The flop. Your turn.'))}
+ test.onclick=()=>{hush();custom.voice=1;voiceFailure=false;save();voiceLabel();$('switch-voice').checked=true;unlocked? say(t('翻牌。请行动。','The flop. Your turn.'),-1):previewVoice()}
  add(t('开启并试听','Enable and test'),test);heading(t('外观与音乐','Style and music'))
 }
 const sizes=[[1/3,.5,1],[.25,.75,1.5],[.5,1,2]]
 function updateUI(){
+ showFeatures()
  voiceLabel();scene();piles()
  document.body.classList.toggle('pro',!!custom.pro)
  put('logs',t('记录','Log'));put('tip',t('图解提示','Guide'))
- $('muteStart').checked=!custom.voice;put('muteText',t('静音入座','Join muted'))
+ $('muteStart').checked=!custom.voice;put('muteText',t('关闭语音入座','Join without speech'))
  put('intro',t('夜航德州扑克','Nightfall Poker'));put('join',t('入座开局','Take a seat'))
  put('introNote',t('虚拟筹码   /   单桌对战   /   2–9 人','Play chips   /   Single table   /   2–9 seats'))
  put('silent',custom.voice?t('入座后开启裁判播报 · 可随时关闭','Dealer voice on entry · Toggle anytime'):t('已静音 · 可随时开启裁判','Voice off · Enable anytime'))
