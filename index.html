@@ -16,14 +16,72 @@ article{margin:12px auto;width:fit-content;background:#002d2bcc;border-radius:30
 #hero{max-width:245px;margin:10px auto 0}section button{flex:1;padding:14px 1px}#call,#next,#start{background:#56dfb2;color:#092d27}#raise{background:#efc477;color:#382707}input{width:54%;accent-color:#efc477}label{margin:14px auto}footer{margin-top:16px}[hidden]{display:none}
 dialog{width:min(410px,96%);border:1px solid #43556e;color:white;border-radius:22px;background:#101e31;padding:22px}dialog::backdrop{background:#030711c9}#volume{width:90px}#sound.on{color:#56dfb2}#info{display:flex;flex-wrap:wrap;justify-content:center;gap:5px 15px}#msg{margin:10px auto}#amount{min-width:44px}
 @media(max-width:600px){body{padding:10px}header,nav{gap:4px}header button{font-size:12px;padding:8px}#volume{width:52px}strong{font-size:16px}.player,.player small{font-size:11px}section button{font-size:13px}#bots i{width:23px;font-size:12px}main{padding:12px 5px;border-radius:26px}#bots{gap:3px}footer{font-size:11px}}
+body{max-width:1080px;background:radial-gradient(ellipse at 50% 42%,#263037,#0b1119 65%,#06090f);font-family:system-ui,sans-serif}
+header{padding:0 0 14px;border-bottom:1px solid #ffffff17;margin-bottom:10px}strong{letter-spacing:2px}strong:after{content:"   /   TEXAS HOLD’EM";font:10px system-ui;color:#bda478;white-space:pre}
+button,select,input[type=text]{background:linear-gradient(#242f3e,#151c29);border:1px solid #ffffff24;box-shadow:0 3px 6px #0003;border-radius:9px}
+input[type=text]{color:white;padding:12px;width:50%}option{background:#172330}input{accent-color:#dfbe79}
+#info span+span:before{content:"◆";font-size:7px;color:#aa9363;margin-right:14px;vertical-align:middle}
+main{position:relative;height:clamp(510px,62vh,660px);margin:25px auto 14px;background:none;box-shadow:none;border:none;padding:0}
+main:before,main:after{content:"";position:absolute;inset:6% 5% 10%;border-radius:999px;pointer-events:none}
+main:before{background:repeating-linear-gradient(40deg,#fff1 0,transparent 1px,transparent 3px),radial-gradient(ellipse,var(--felt),#0007),var(--felt);border:17px solid #242427;box-shadow:0 18px 30px #000b,0 7px #5c3726,0 0 0 3px #947244,0 0 0 9px #17161b,inset 0 0 0 3px #d1ad69,inset 0 3px 38px 9px #000a}
+main:after{inset:14% 10% 18%;border:1px solid #ffedab51}
+#center{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);z-index:1}
+#center:before{content:"♠   N I G H T F A L L   ♠";font:bold 13px Georgia;letter-spacing:3px;color:#fff7d67a;white-space:pre}
+#rank{color:white;text-shadow:0 1px 3px black}
+article{margin:8px auto;font-weight:600;color:#ffe6ab;background:#0514149c;border:1px solid #ffe6ab4d;white-space:nowrap}
+article:before,b.chip:before{content:"";display:inline-block;border-radius:50%;width:12px;height:12px;vertical-align:-2px;margin-right:7px;border:3px dashed #fff5de;background:#c24143;box-shadow:0 2px #742424,0 4px #b74337,0 6px #641a23}
+.player{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);background:linear-gradient(140deg,#273443,#0d121b 82%);box-shadow:0 6px 12px #0008,inset 0 1px #fff2;border:1px solid #64707a;border-radius:16px;width:clamp(120px,15vw,154px);padding:7px;z-index:2;line-height:1.3}
+.player.active{border-color:#f7d380;box-shadow:0 0 0 2px #d9ac52,0 0 23px #efc87d99;background:linear-gradient(#453a2b,#11161b)}
+.player em{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font:600 14px system-ui}.player small{display:block;font-size:12px}
+.player u{position:absolute;top:50%;left:0;transform:translate(-50%,-50%);border:2px solid #d0b37e;border-radius:50%;background:radial-gradient(#505970,#131925);font:25px/42px Georgia;width:46px;text-decoration:none}
+.player q{quotes:none;position:absolute;right:-6px;bottom:-7px;border-radius:50%;background:#f6e9c6;color:black;font:bold 12px/21px system-ui;width:21px;box-shadow:0 2px 4px #0008}
+.player .cards{position:absolute;bottom:95%;left:50%;transform:translateX(-50%);margin:0;gap:1px}
+.player i:first-child{transform:rotate(-8deg)}.player i:last-child{transform:rotate(8deg)}
+#bots i{width:28px}#bots .cards{bottom:91%}
+#hero .player{width:178px;top:91%}#hero i{width:clamp(45px,6vw,60px)}
+#board i{width:clamp(40px,6vw,58px)}i{box-shadow:0 3px 5px #0006,inset 0 0 0 1px #0001}
+.back{background:repeating-linear-gradient(45deg,#ffffff25 0 1px,transparent 1px 4px),var(--back)}
+.four .s2{color:#185bb6}.four .s3{color:#067b53}
+#dock{max-width:810px;margin:auto;background:#121a25;border:1px solid #ffffff1c;border-radius:20px;padding:10px 18px 16px;box-shadow:0 10px 24px #0003}
+#dock label{margin:9px 0 14px}#msg{margin:0;font-weight:600;color:#ffe3ac}#tip,#quick button{font-size:13px;padding:6px 10px}#quick{display:flex;gap:5px}#quick button{color:#d3e4f2}
+#call,#next,#apply{background:linear-gradient(#77e8c1,#3abe9a);color:#072b24}#raise{background:linear-gradient(#ffe2a0,#d3a14e)}#all{color:#ffb5a9;background:#48282b}#next{margin-top:10px;width:100%}
+dialog{max-height:90dvh;text-align:left}dialog h3{font-size:14px;color:#efc477;border-top:1px solid #fff2;padding-top:14px}dialog label{font-size:14px}dialog section{position:sticky;top:0;background:#101e31;z-index:3}dialog section button{flex:none;padding:6px 14px}dialog button#apply,dialog button#start{width:100%}#coach p{line-height:1.65}#coach small{display:block;line-height:1.7}
+@media(max-width:760px){
+strong:after{display:none}strong{font-size:15px;letter-spacing:0}header{gap:3px}header button{padding:8px 6px;font-size:12px}nav{gap:3px}#volume{display:none}
+main{height:510px;margin:20px auto 5px}main:before{inset:6% 3% 9%;border-width:10px}main:after{inset:11% 8% 14%}
+.player,#hero .player{width:min(24vw,115px);padding:5px 1px;border-radius:12px}.player em,.player small{font-size:11px}.player u{width:23px;font:14px/19px Georgia;top:0;left:7px;border-width:1px}.player q{font-size:10px;line-height:16px;width:16px}.player b{font-size:12px}#bots i{width:22px}#hero i{width:39px;font-size:17px}
+#center:before{font-size:10px;letter-spacing:1px}#board i{width:min(12vw,45px)}#center{top:46%}article{font-size:13px;margin:5px auto;padding:4px 12px}#rank{font-size:11px}
+#dock{padding:9px}#dock label{gap:5px;font-size:12px}#size{flex:1;min-width:35px;width:20%}#quick button{padding:5px;font-size:11px}#info{gap:5px;font-size:11px}#info span+span:before{margin-right:5px}#msg{font-size:13px}#tip{white-space:nowrap}
+}
+#tip{flex:none;padding:7px 16px;color:#f8d897}#msg{overflow-wrap:anywhere;text-align:left}
+#hero .player u{left:4px}
+#bots .player:not(.dim) small.bet:before{content:'';display:inline-block;width:8px;height:8px;background:#bd3543;border:2px dashed white;border-radius:50%;vertical-align:0;margin-right:5px;box-shadow:0 2px #912132,0 4px #cf3948}
+@media(max-width:760px){
+#hero .player u{top:75%;left:0}
+#bots .player{top:var(--y)}
+#bots .player small{font-size:10px}
+#bots .player:not(.dim) small.bet:before{display:none}
+#hero .player{top:92%}
+#hero i{width:36px}
+#board i{width:min(11vw,44px)}
+#center{top:45%}
+#bots .player u{top:75%;left:1px}
+.player u{width:19px;line-height:17px;font-size:12px}
+#bots .player{width:min(23vw,106px)}
+#hero .player{width:min(25vw,115px)}
+#info span+span:before{margin-right:3px}
+}
+@media(max-width:390px){strong{font-size:12px}header button{font-size:11px;padding:8px 5px}#info{font-size:10px}}
 </style>
-<header><strong id="brand"></strong><nav><button id="sound" onclick="music()"></button><input type="range" id="volume" min="0" max="100" oninput="volumeChange()"><button id="lang" onclick="english=!english;save();render()"></button><button id="settings" onclick="configure()"></button></nav></header>
+<header><strong id="brand"></strong><nav><button id="sound" onclick="music()"></button><input type="range" id="volume" min="0" max="100" oninput="volumeChange()"><button id="lang" onclick="english=!english;save();render()"></button><button id="profile" onclick="customize()"></button><button id="settings"  onclick="configure()"></button></nav></header>
 <aside id="info"></aside>
-<main><div id="bots"></div><article id="pot"></article><div class="cards" id="board"></div><small id="rank"></small><div id="hero"></div></main>
-<p id="msg" role="status"></p>
-<div id="controls"><label><span id="to"></span><input type="range" id="size" oninput="$('amount').textContent=this.value"><b id="amount"></b></label>
-<section><button id="fold" onclick="act(-1)"></button><button id="call" onclick="act(high)"></button><button id="raise" onclick="act(+$('size').value)"></button><button id="all" onclick="act(limit())"></button></section></div>
+<main><div id="bots"></div><div id="center"><article id="pot"></article><div class="cards" id="board"></div><small id="rank"></small></div><div id="hero"></div></main>
+<div id="dock"><section><p id="msg" role="status"></p><button id="tip" onclick="guide()"></button></section>
+<div id="controls"><label><span id="to"></span><input type="range" id="size" oninput="$('amount').textContent=this.value"><b id="amount"></b><span id="quick"><button onclick="quick(.33)">⅓</button><button onclick="quick(.5)">½</button><button onclick="quick(1)">1×</button></span></label>
+<section><button id="fold" onclick="wager(-1)"></button><button id="call" onclick="wager(high)"></button><button id="raise" onclick="wager(+$('size').value)"></button><button id="all" onclick="wager(limit())"></button></section></div>
 <button id="next" onclick="over()?configure():deal()"></button>
+</div><dialog id="personal"><section><b id="profileTitle"></b><button onclick="$('personal').close()">×</button></section><div id="fields"></div><button id="apply" onclick="$('personal').close()"></button></dialog>
+<dialog id="coach"><section><b id="guideTitle"></b><button onclick="$('coach').close()">×</button></section><h3 id="current"></h3><p id="advice"></p><small id="learn"></small><p id="explain"></p><small id="order"></small></dialog>
 <footer id="foot"></footer>
 <details style="margin:18px auto;color:#c3d5e2;line-height:1.8"><summary id="help"></summary><small id="rules"></small></details><dialog id="options"><section><b id="title"></b><button onclick="$('options').close()">×</button></section>
 <label><span id="modeLabel"></span><select id="mode" onchange="hint()"><option value="0"></option><option value="1"></option></select></label>
@@ -38,7 +96,7 @@ try{prefs=JSON.parse(localStorage.nightPoker||'{}')}catch{}
 let english=!!prefs.english,mode=prefs.mode??0,count=prefs.count||4,chips=prefs.chips||1000,pace=prefs.pace||5
 const t=(a,b)=>english?b:a
 $('volume').value=prefs.volume??30
-function save(){try{localStorage.nightPoker=JSON.stringify({english,mode,count,chips,pace,volume:$('volume').value})}catch{}}
+function save(){try{localStorage.nightPoker=JSON.stringify({custom,english,mode,count,chips,pace,volume:$('volume').value})}catch{}}
 for(let i=2;i<=9;i++)$('count').add(new Option(i,i))
 const modes=()=>[t('休闲桌','Casual'),t('经典锦标赛','Classic tournament')]
 function configure(){
@@ -55,18 +113,76 @@ let ctx,gain,playing=false,beat=0,clock
 function volumeChange(){if(gain)gain.gain.setTargetAtTime($('volume').value/100,ctx.currentTime,.03);save()}
 function note(n,time,duration,level){
  let o=ctx.createOscillator(),g=ctx.createGain()
- o.frequency.value=440*2**((n-69)/12);o.connect(g);g.connect(gain)
+ o.type=custom.track===2?'triangle':'sine';o.frequency.value=440*2**((n-69)/12);o.connect(g);g.connect(gain)
  g.gain.setValueAtTime(0,time);g.gain.linearRampToValueAtTime(level,time+.06);g.gain.exponentialRampToValueAtTime(.0001,time+duration);o.start(time);o.stop(time+duration)
 }
+let custom={nick:'',icon:0,felt:0,back:0,suits:0,track:0,speed:1,safe:1,...prefs.custom}
+const icons=['♠','♛','♞','♣','♥','♦','★','☾','♜']
+const places=['','','50,11','15,27 85,27','13,29 50,11 87,29','14,68 28,12 72,12 86,68','13,68 15,27 50,10 85,27 87,68','13,68 15,27 34,10 66,10 85,27 87,68','18,91 13,68 15,27 50,10 85,27 87,68 82,91','18,91 13,68 15,27 34,10 66,10 85,27 87,68 82,91']
+function styleTable(){
+ let s=document.body.style
+ s.setProperty('--felt',['#148465','#1a608b','#8b3046','#584384','#365258'][custom.felt])
+ s.setProperty('--back',['#214470','#a22233','#22242b','#604493'][custom.back])
+ document.body.classList.toggle('four',!!custom.suits)
+}
+function customize(){
+ put('profileTitle',t('个性化','Personalize'));put('apply',t('完成','Done'))
+ $('fields').replaceChildren()
+ function add(title,node){
+ let l=document.createElement('label');l.append(title,node);$('fields').append(l)
+ }
+ let nick=document.createElement('input');nick.type='text';nick.maxLength=12;nick.value=custom.nick;nick.placeholder=t('最多 12 个字符','Up to 12 chars')
+ nick.oninput=()=>{custom.nick=nick.value.trim();save();render()};add(t('昵称','Nickname'),nick)
+ function choice(id,title,values){
+ let s=document.createElement('select');s.id='opt'+id
+ values.forEach((v,i)=>s.add(new Option(v,i)));s.value=custom[id]
+ s.onchange=()=>{custom[id]=+s.value;save();if(id==='track'&&playing)restartSong();render()}
+ add(title,s)
+ }
+ choice('icon',t('头像','Avatar'),icons)
+ choice('felt',t('桌布','Felt'),t('翡翠绿,深海蓝,勃艮第红,紫罗兰,石墨灰','Emerald,Ocean,Burgundy,Violet,Graphite').split(','))
+ choice('back',t('牌背','Card backs'),t('藏蓝,绯红,曜黑,紫晶','Navy,Ruby,Onyx,Amethyst').split(','))
+ choice('suits',t('花色','Suits'),[t('经典双色','Classic'),t('四色','Four colors')])
+ choice('speed',t('电脑出牌速度','AI speed'),[t('慢','Slow'),t('标准','Normal'),t('快','Fast')])
+ choice('safe',t('全下确认','Confirm all-in'),[t('关','Off'),t('开','On')])
+ choice('track',t('背景音乐','Soundtrack'),t('午夜海岸,雨中漫步,霓虹列车,月光花园','Midnight Coast,Rain Walk,Neon Express,Moon Garden').split(','))
+ let v=$('volume').cloneNode();v.removeAttribute('id');v.style.display='block';v.value=$('volume').value;v.oninput=()=>{$('volume').value=v.value;volumeChange()};add(t('音量','Volume'),v)
+ let play=document.createElement('button');play.onclick=()=>{music();play.textContent=$('sound').textContent};play.textContent=$('sound').textContent;add(t('试听','Player'),play)
+ $('personal').showModal()
+}
+function restartSong(){
+ clearInterval(clock);gain.disconnect();gain=ctx.createGain();gain.connect(ctx.destination);volumeChange();beat=0;bar();clock=setInterval(bar,[3200,2700,2000,4000][custom.track])
+}
 function bar(){
- let chord=[[45,52,59,60,64],[41,48,57,60,64],[48,55,59,62,67],[43,50,57,59,62]][beat++%4],now=ctx.currentTime
- chord.forEach(n=>note(n,now,3.6,.055))
- ;[2,4,3,1,3,4].forEach((i,j)=>note(chord[i]+12,now+j*.4,1.4,.045))
+ let k=custom.track,d=[.4,.35,.25,.5][k],chords=[
+ [[45,52,59,60,64],[41,48,57,60,64],[48,55,59,62,67],[43,50,57,59,62]],
+ [[38,45,53,57,60],[43,50,53,59,62],[36,43,52,59,64],[45,52,55,60,64]],
+ [[40,47,52,55,59],[43,50,55,59,62],[38,45,50,54,57],[36,43,48,52,55]],
+ [[41,48,55,57,60],[43,50,55,59,62],[40,47,55,59,64],[45,52,57,60,67]]
+ ][k],chord=chords[beat++%4],now=ctx.currentTime
+ chord.forEach(n=>note(n,now,d*9,.043))
+ ;[[2,4,3,1,3,4],[4,-1,3,2,-1,1,2],[0,2,1,3,0,4,1,3],[3,-1,4,-1,2,-1,1]][k].forEach((i,j)=>{if(i>=0)note(chord[i]+(k===2?0:12),now+j*d,d*(k===2?1:4),.05)})
+}
+function guide(){
+ let p=P[0],d=Math.min(high-p.bet,p.stack)
+ put('guideTitle',t('牌桌小助手','Table guide'))
+ put('current',$('rank').textContent+' · '+$('pot').textContent)
+ put('advice',end?t('本手已结算。分配额包含收回的本金。','Payouts include returned bets.'):p.fold?t('你已经弃牌，可以观察其他玩家。','You folded. Watch the rest of the hand.'):turn?t('金框表示正在行动的玩家。等轮到你再查看跟注金额。','The gold border marks the active seat. Check back on your turn for the call amount.'):d?t('你本轮已下 '+p.bet+'，再投入 '+d+' 可跟注。弃牌无需再投入，但会放弃本手底池。','You have put in '+p.bet+' this round. Call for '+d+' more, or fold and give up this pot.'):t('现在可以免费过牌，保留争夺底池的机会。如果后面有人下注，你还需要再决定。','You can check for free and stay in the hand. If someone bets later, you decide again.'))
+ put('learn',t('翻牌前每人两张底牌。翻牌发三张公共牌，转牌和河牌各发一张。最终从七张中选最强五张，也可以只用公共牌。','Start with two hole cards. The flop adds three shared cards, then the turn and river add one each. Use the best five of seven, even if all five are on the board.'))
+ put('explain',t('加注到指本轮总额。快捷键按当前底池的比例增加下注，受最小加注额和筹码限制。全下会投入所有剩余筹码。提示只使用你的牌和公开信息。','Raise to means your total this round. Shortcuts add a fraction of the current pot, within legal limits. All-in risks your remaining stack. Tips use only your cards and public information.'))
+ put('order',ranks().reverse().join(' › '));$('coach').showModal()
+}
+function wager(v){
+ if(custom.safe&&v>=limit()&&!confirm(t('确认投入全部剩余筹码？','Commit all remaining chips?')))return
+ act(v)
+}
+function quick(f){
+ let s=$('size');s.value=Math.max(+s.min,high+Math.round(pot()*f));put('amount',s.value)
 }
 function music(){
  if(!ctx){ctx=new AudioContext();gain=ctx.createGain();gain.connect(ctx.destination);volumeChange()}
  playing=!playing
- if(playing){ctx.resume();bar();clock=setInterval(bar,3200)}else{clearInterval(clock);ctx.suspend()}
+ if(playing){ctx.resume();restartSong()}else{clearInterval(clock);ctx.suspend()}
  audioLabel()
 }
 function audioLabel(){
@@ -84,7 +200,7 @@ function score(cards){
  return type*16**5+(s?[s]:u).reduce((v,x,i)=>v+x*16**(4-i),0)
 }
 function kind(a){return Math.floor(score(a)/16**5)}
-function cards(a){return a.map(c=>c===null?'<i class="empty"></i>':c<0?'<i class="back">♠</i>':'<i class="'+(c>=13&&c<39?'red':'')+'">'+('23456789TJQKA'[c%13].replace('T','10'))+'<span>'+'♠♥♦♣'[Math.floor(c/13)]+'</span></i>').join('')}
+function cards(a){return a.map(c=>c===null?'<i class="empty"></i>':c<0?'<i class="back">♠</i>':'<i class="s'+Math.floor(c/13)+' '+(c>=13&&c<39?'red':'')+'">'+('23456789TJQKA'[c%13].replace('T','10'))+'<span>'+'♠♥♦♣'[Math.floor(c/13)]+'</span></i>').join('')}
 let P,board,deck,hand,dealer,turn,high,step,bb,level,end,timer,prizes,show,place
 const alive=()=>P.filter(p=>p.stack>0),live=()=>P.filter(p=>!p.fold),able=()=>live().filter(p=>p.stack),pot=()=>P.reduce((s,p)=>s+p.total,0)
 function after(i,test){
@@ -119,7 +235,7 @@ function advance(from){
  let a=able()
  if(a.length<2)high=Math.max(...live().map(p=>p.bet))
  turn=after(from,p=>!p.fold&&p.stack&&(p.bet<high||a.length>1&&p.seen===null))
- if(turn>=0){render();if(turn)timer=setTimeout(bot,420);return}
+ if(turn>=0){render();if(turn)timer=setTimeout(bot,[1100,530,170][custom.speed]);return}
  if(board.length===5)break
  board.push(...deck.splice(0,board.length?1:3));high=0;step=bb;from=dealer
  P.forEach(p=>{p.bet=0;p.seen=null})
@@ -143,7 +259,7 @@ function act(target){
  advance(turn)
 }
 function bot(){
- if($('options').open){timer=setTimeout(bot,300);return}
+ if(document.querySelector('dialog[open]')){timer=setTimeout(bot,300);return}
  let p=P[turn],d=high-p.bet,u=p.hole.map(c=>c%13),k=board.length?kind(board.concat(p.hole)):u[0]===u[1]?2:Math.max(...u)>=10?1:0
  if(d&&Math.random()<(d/(pot()+d)+.21)/(1+k))return act(-1)
  act(canRaise()&&Math.random()<.08+.055*k?Math.min(limit(),high+Math.max(step,bb*2)):high)
@@ -166,16 +282,21 @@ function finish(){
  render()
 }
 function over(){return mode&&(!P[0].stack||alive().length===1)}
-const nameOf=i=>i?['','Mia','Leo','Kai','Eve','Max','Zoe','Sam','Ivy'][i]:t('你','You')
+const nameOf=i=>i?['','Mia','Leo','Kai','Eve','Max','Zoe','Sam','Ivy'][i]:custom.nick||t('你','You')
 const ranks=()=>t('高牌,一对,两对,三条,顺子,同花,葫芦,四条,同花顺','High card,Pair,Two pair,Trips,Straight,Flush,Full house,Quads,Straight flush').split(',')
 function seat(p){
  let state=!p.initial?t('已淘汰','Out'):p.fold?t('弃牌','Fold'):end?show?ranks()[Math.floor(p.score/16**5)]:'—':(!p.stack?t('全下 ','All-in '):t('已下 ','Bet '))+p.bet
- return '<div class="player '+(p.fold?'dim':!end&&turn===p.i?'active':'')+'">'+(dealer===p.i?'Ⓓ ':'')+nameOf(p.i)+' <b>'+p.stack+'</b><div class="cards">'+cards(!p.i||show&&!p.fold?p.hole:[-1,-1])+'</div><small>'+state+'</small></div>'
+ let [x,y]=p.i?places[count].split(' ')[p.i-1].split(','):[50,91]
+ let n=document.createElement('em');n.textContent=nameOf(p.i);n.title=n.textContent
+ return '<div style="--x:'+x+'%;--y:'+y+'%" class="player '+(p.fold?'dim':!end&&turn===p.i?'active':'')+'"><u>'+icons[p.i||custom.icon]+'</u>'+(dealer===p.i?'<q>D</q>':'')+n.outerHTML+'<b>'+p.stack+'</b><div class="cards">'+cards(!p.i||show&&!p.fold?p.hole:[-1,-1])+'</div><small class="'+(!end&&p.bet?'bet':'')+'">'+state+'</small></div>'
 }
 function render(){
+ styleTable();put('profile',t('个性化','Style'));put('tip',t('？ 提示','? Tips'))
+ $('quick').querySelectorAll('button').forEach(b=>b.disabled=end||!!turn||!canRaise())
+
  put('help',t('玩法与牌型','Rules and hands'))
  put('rules',t('每人两张底牌，从底牌和五张公共牌中任选最强五张。Ⓓ 是庄家。跟注补齐差额，加注金额包含本轮已下的筹码。平局平分，边池按投入分别结算。牌型从强到弱为 ','Use the best five of your two cards and five community cards. Ⓓ marks the dealer. Call to match, raise to the total street bet. Ties split each eligible pot. Strongest first: ')+ranks().reverse().join(' › '))
- document.documentElement.lang=english?'en':'zh-CN';put('brand',t('♠ 夜航','♠ Nightfall'));put('lang',t('EN','中文'));put('settings',t('设置','Setup'));audioLabel()
+ document.documentElement.lang=english?'en':'zh-CN';put('brand',t('♠ 夜航','♠ Nightfall'));put('lang',t('EN','中文'));put('settings',t('牌局','Table'));audioLabel()
  $('info').innerHTML=[modes()[mode],t('第 ','Hand ')+hand+t(' 手',''),t('盲注 ','Blinds ')+bb/2+'/'+bb,mode?'Lv.'+(level+1)+' · '+t('剩余 ','Left ')+(end?alive().length:P.filter(p=>p.initial).length)+'/'+count:count+t(' 人',' seats')].map(s=>'<span>'+s+'</span>').join('')
  $('bots').style.gridTemplateColumns='repeat('+Math.min(count-1,4)+',minmax(0,160px))'
  $('bots').innerHTML=P.slice(1).map(seat).join('');$('hero').innerHTML=seat(P[0])
